@@ -16,6 +16,11 @@ The lie is the bedtime promise; the two clock times are the whole
 mechanism — the promise at the bathroom mirror, and the after-midnight
 search that quietly proves it false, every single day.
 
+Before writing anything, `main.ts` guards the brief: it throws if the
+line exceeds 240 characters or contains a second sentence-ending
+period outside the quoted speech, so the entry can never silently
+drift past the one-sentence limit.
+
 ## Run
 
 ```sh
